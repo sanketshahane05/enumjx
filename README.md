@@ -11,7 +11,7 @@ const Status = Enums.Status('Active', 'Pending', 'Done');
 Status.Active === Status.fromName('active'); // true
 ```
 
-The npm package exports both `Enums` and the React components from one import. [`enums.js`](./enums.js) is also a standalone ES module with no React dependency; [`enums.min.js`](./enums.min.js) is its minified build. Try the [interactive browser demo](./index.html).
+The npm package exports both `Enums` and the React components from one import. [`enums.js`](./enums.js) is also a standalone ES module with no React dependency; [`enums.min.js`](./enums.min.js) is its minified build. Try the [interactive browser demo](https://sanketshahane05.github.io/enumjx/).
 
 The source files carry a copyright and license header. Keep the copyright and permission notice when redistributing under MIT. A source credit is visible to readers; it does not track who installs or runs the library.
 
@@ -31,7 +31,7 @@ React is a peer dependency of the package. A React app will normally already hav
 </script>
 ```
 
-The [demo](./index.html) imports the standalone core module directly and runs on GitHub Pages or another static web server.
+The [demo](https://sanketshahane05.github.io/enumjx/) imports the standalone core module directly and runs on GitHub Pages or another static web server.
 
 ## Define enums
 
